@@ -34,20 +34,32 @@
     li {font-family:Arial, Helvetica, sans-serif;
         font-size: 10px;
         color: #5846bb;
-        text-align: left;}
+        text-align: left;
+    }
+
+
+    table, td, th {
+        width: 33%;
+        margin:auto;
+        border:1px solid brown;
+        border-collapse: collapse;
+        background-color: antiquewhite
+    }
+
   
 
 </style>
 
 </head>
 <body>
-    <h1>Tu Centro de Bienestar</h1>
-    <h2>Este es un segundo título</h2>
+    <h1>Hikari</h1>
+    <h2>Tu Centro de Bienestar</h2>
     <h3>Inicio</h3>
     <ol>
         <li><a href="#quienes-somos">Quiénes somos</a></li>
         <li><a href="#objetivo">Nuestro objetivo</a></li>
         <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#tarifas">Nuestras tarifas</a></li>
         <li>Solicita Información</li>
     </ol>
 
@@ -91,13 +103,49 @@
    
     <h3 id="servicios">Servicios</h3>
     <ul>
-        <li>Masajes terapéuticos</li>
-        <li>Clases de yoga y meditación</li>
+        <li>Yoga</li>
+        <li>Pilates</li>
+        <li>Taichi</li>
+        <li>Meditación</li>
         <li>Asesoramiento nutricional</li>
         <li>Programas de bienestar personalizados</li>
     </ul>
+
+    <h3 id="tarifas">Nuestras tarifas</h3>
+
+    <table border="1">
+        <caption>Nuestras Tarifas</caption>
+        <tr>
+            <th>Servicio</th>
+            <th>Precio</th>
+        </tr>
+        <tr>
+            <td>Yoga</td>
+            <td>40€/mes</td>
+        </tr>
+        <tr>
+            <td>Pilates</td>
+            <td>40€/mes</td>
+        </tr>
+        <tr>
+            <td>Taichi</td>
+            <td>40€/mes</td>
+        </tr>
+        <tr>
+            <td>Meditación</td>
+            <td>40€/mes</td>
+        </tr>
+        <tr>
+            <td>Asesoramiento nutricional</td>
+            <td>40€/mes</td>
+        </tr>
+    </table>
+
+
+
    
-    <h3>Solicita Información</h3>   
+    <h3>Solicita Información</h3>  
+    <p><a href="formulario.html">Contacta con nosotros</a></p>
     
    
 </body>
