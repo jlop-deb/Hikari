@@ -26,35 +26,47 @@
         color: #008B8B;
         text-align: left;
     }
+
     p {font-family:Arial, Helvetica, sans-serif;
-        font-size: 10px;
-        color: #000000;
+        font-size: 20px;
+        color: #00008B;
         text-align: justify;
     }
+
     li {font-family:Arial, Helvetica, sans-serif;
-        font-size: 10px;
+        font-size: 20px;
         color: #5846bb;
         text-align: left;
     }
 
-
     table, td, th {
         width: 33%;
-        margin:auto;
-        border:1px solid brown;
+        margin: auto;
+        border:2px solid brown;
         border-collapse: collapse;
         background-color: antiquewhite
     }
 
     body { background-image: url('img/fondo\ de\ prueba2.png');
-                background-repeat: no-repeat;
-                background-position: center center;
-                background-attachment: scroll;
-                background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-attachment: scroll;
+            background-size: 100% 100%; 
+    }
 
-            }
+    a { text-decoration: none;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 20px; color:#5846bb}
 
-  
+    a:link { color:#000000;}
+    a:visited { color: grey;}
+    a:hover { color: red; font-weight: bold;}
+    a:active { color: green;}
+
+    ul {list-style:circle;
+    }
+
+
 
 </style>
 
@@ -68,7 +80,7 @@
         <li><a href="#objetivo">Nuestro objetivo</a></li>
         <li><a href="#servicios">Servicios</a></li>
         <li><a href="#tarifas">Nuestras tarifas</a></li>
-        <li>Solicita Información</li>
+        <li><a href="formulario.html">Solicita información</a></li>
     </ol>
 
     <h3 id="quienes-somos">Quiénes somos</h3>
@@ -121,15 +133,15 @@
 
     <h3 id="tarifas">Nuestras tarifas</h3>
 
-    <table border="1">
-        <caption>Nuestras Tarifas</caption>
+    <table>
+       
         <tr>
             <th>Servicio</th>
             <th>Precio</th>
         </tr>
         <tr>
             <td>Yoga</td>
-            <td>40€/mes</td>
+            <td>45€/mes</td>
         </tr>
         <tr>
             <td>Pilates</td>
@@ -137,24 +149,19 @@
         </tr>
         <tr>
             <td>Taichi</td>
-            <td>40€/mes</td>
+            <td>45€/mes</td>
         </tr>
         <tr>
             <td>Meditación</td>
-            <td>40€/mes</td>
+            <td>50€/mes</td>
         </tr>
         <tr>
             <td>Asesoramiento nutricional</td>
-            <td>40€/mes</td>
+            <td>50€/mes</td>
         </tr>
     </table>
 
-
-
    
-    <h3>Solicita Información</h3>  
-    <p><a href="formulario.html">Contacta con nosotros</a></p>
-    
    
 </body>
 </html>
